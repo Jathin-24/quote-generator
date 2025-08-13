@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Random Quote Generator ✨</h1>
+            <p>Discover inspiration, one quote at a time</p>
+        </header>
+
+        <main>
+            <!-- Quote Display Area -->
+            <div class="quote-section">
+                <div id="quote-container" class="quote-container">
+                    <div id="loading" class="loading">
+                        <div class="spinner"></div>
+                        <p>Loading wisdom...</p>
+                    </div>
+                    
+                    <div id="quote-content" class="quote-content" style="display: none;">
+                        <blockquote id="quote-text">
+                            <!-- Quote will be loaded here -->
+                        </blockquote>
+                        <div class="quote-meta">
+                            <cite id="quote-author">— Author</cite>
+                            <span id="quote-category" class="category-tag"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rating System -->
+                <div id="rating-section" class="rating-section" style="display: none;">
+                    <h3>Rate this quote:</h3>
+                    <div class="star-rating" id="star-rating">
+                        <span class="star" data-rating="1">★</span>
+                        <span class="star" data-rating="2">★</span>
+                        <span class="star" data-rating="3">★</span>
+                        <span class="star" data-rating="4">★</span>
+                        <span class="star" data-rating="5">★</span>
+                    </div>
+                    <div id="rating-feedback" class="rating-feedback"></div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="actions">
+                    <button id="next-quote" class="btn btn-primary">
+                        🎯 Next Quote
+                    </button>
+                    <button id="show-stats" class="btn btn-secondary">
+                        📊 View Stats
+                    </button>
+                </div>
+            </div>
+
+            <!-- Statistics Section -->
+            <div id="stats-section" class="stats-section" style="display: none;">
+                <h2>📊 Quote Statistics</h2>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3 id="total-quotes">--</h3>
+                        <p>Total Quotes</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="total-ratings">--</h3>
+                        <p>Total Ratings</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="overall-average">--</h3>
+                        <p>Average Rating</p>
+                    </div>
+                </div>
+
+                <div class="top-quotes">
+                    <h3>🏆 Top Rated Quotes</h3>
+                    <div id="top-quotes-list">
+                        <!-- Top quotes will be loaded here -->
+                    </div>
+                </div>
+
+                <button id="back-to-quotes" class="btn btn-primary">
+                    ← Back to Quotes
+                </button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built with ❤️ for daily inspiration</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
